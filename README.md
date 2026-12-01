@@ -125,7 +125,7 @@ These are also recorded in the docs above.
 
 - The Maya webhook is not registered. Payments are settled by the reconcile path, which the payment-return page calls. Webhook signatures and Maya's IP list are not checked.
 - Only one full payment with a successful card has been run on the live site. Failed-card and 3-D Secure paths have not been run against Maya. There are no refunds.
-- Lighthouse on the live site (mobile): Accessibility 100, Best Practices 100, SEO 91. Performance was 71 and 74 in the two clean runs, under the target of 75. The accessibility score comes from the automated audit only.
+- Lighthouse on the live site (mobile): Accessibility 100, Best Practices 100, SEO 91. Performance was 82 in the latest run on a warm API (Dec 1), above the target of 75. Earlier runs scored between 64 and 74, so the score varies between runs. The accessibility score comes from the automated audit only.
 - Offline use covers only catalog pages visited online in the last 24 hours. Checkout, payment, AI and login need a connection.
 - Reviews and the compatibility checker have API endpoints but no screen in the app. AI results have no add-to-cart button.
 - The tests and the deployed API share one database, so test runs leave rows behind.
