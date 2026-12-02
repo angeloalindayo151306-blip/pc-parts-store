@@ -17,6 +17,7 @@ const MockCheckout = lazy(() => import('./pages/MockCheckout.jsx'));
 const Login = lazy(() => import('./pages/Login.jsx'));
 const Register = lazy(() => import('./pages/Register.jsx'));
 const AiAssistant = lazy(() => import('./pages/AiAssistant.jsx'));
+const Admin = lazy(() => import('./pages/Admin.jsx'));
 
 function PageFallback() {
   return (
@@ -51,6 +52,7 @@ export default function App() {
               <Route path="/checkout" element={<Checkout />} />
               <Route path="/orders" element={<Orders />} />
               <Route path="/orders/:id" element={<OrderDetail />} />
+              <Route path="/admin/*" element={<Admin />} />
             </Route>
 
             <Route
