@@ -23,8 +23,9 @@ export default function Login() {
     setError('');
     setBusy(true);
     try {
-      await login(form.email, form.password);
-      navigate(from, { replace: true });
+      const data = await login(form.email, form.password);
+      const isAdmin = data?.user?.role === 'admin';
+      navigate(isAdmin && from === '/' ? '/admin' : from, { replace: true });
     } catch (err) {
       setError(err.message);
     } finally {
